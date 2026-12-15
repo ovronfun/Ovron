@@ -1,0 +1,132 @@
+.button {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(8 * var(--u));
+  height: calc(49 * var(--u));
+  padding: 0 calc(20 * var(--u));
+  border-radius: calc(12 * var(--u));
+  font-size: calc(16 * var(--u));
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.3s var(--ease-out),
+    background 0.3s var(--ease-out),
+    border-color 0.3s var(--ease-out);
+}
+
+.button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.button:not(:disabled):active {
+  transform: translateY(0) scale(0.98);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fill {
+  background: var(--grad-brand);
+  color: #1a0f0d;
+  box-shadow:
+    0 calc(8 * var(--u)) calc(26 * var(--u)) rgba(238, 110, 87, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-150%) skewX(-18deg);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.fill:not(:disabled):hover {
+  box-shadow:
+    0 calc(12 * var(--u)) calc(36 * var(--u)) rgba(246, 174, 142, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.fill:not(:disabled):hover::after {
+  animation: lightSweep 0.8s var(--ease-out) 1;
+}
+
+.ghost {
+  border: 1px solid rgba(255, 226, 212, 0.36);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--ink);
+}
+
+.ghost:not(:disabled):hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.light {
+  background: #fff4ee;
+  color: #1a0f0d;
+}
+
+.light:not(:disabled):hover {
+  background: #ffffff;
+}
+
+.dark {
+  background: #161922;
+  border: 1px solid rgba(246, 174, 142, 0.18);
+  color: var(--ink);
+}
+
+.dark:not(:disabled):hover {
+  background: #1d212c;
+}
+
+.spinner {
+  width: calc(14 * var(--u));
+  height: calc(14 * var(--u));
+  border-radius: 999px;
+  border: 2px solid transparent;
+  border-top-color: var(--coral);
+  border-right-color: var(--peach);
+  animation: spin 0.75s linear infinite;
+  flex-shrink: 0;
+}
+
+.fill .spinner,
+.light .spinner {
+  border-top-color: #1a0f0d;
+  border-right-color: var(--coral-deep);
+}
+
+@keyframes lightSweep {
+  0% {
+    transform: translateX(-150%) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(260%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

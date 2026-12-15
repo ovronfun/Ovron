@@ -1,0 +1,160 @@
+.page {
+  max-width: calc(1160 * var(--u));
+  margin: 0 auto;
+  padding: calc(48 * var(--u)) calc(32 * var(--u)) calc(96 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(48 * var(--u));
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(20 * var(--u));
+  padding-bottom: calc(24 * var(--u));
+  border-bottom: 1px solid var(--line);
+}
+
+.heading {
+  font-size: calc(44 * var(--u));
+  line-height: 1.05;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: calc(20 * var(--u));
+}
+
+.sectionTitle {
+  font-size: calc(13 * var(--u));
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(168 * var(--u)), 1fr));
+  gap: calc(14 * var(--u));
+}
+
+.swatchCard {
+  border-radius: calc(12 * var(--u));
+  padding: calc(12 * var(--u));
+  border: 1px solid var(--line-2);
+  background: var(--bg-2);
+  display: flex;
+  flex-direction: column;
+  gap: calc(10 * var(--u));
+}
+
+.swatchColor {
+  height: calc(48 * var(--u));
+  border-radius: calc(8 * var(--u));
+  border: 1px solid var(--line);
+}
+
+.swatchMeta {
+  display: flex;
+  flex-direction: column;
+  gap: calc(2 * var(--u));
+}
+
+.swatchName {
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  color: var(--ink);
+}
+
+.swatchValue {
+  font-family: var(--mono);
+  font-size: calc(11 * var(--u));
+  color: var(--ink-3);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(16 * var(--u));
+}
+
+.glassRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(280 * var(--u)), 1fr));
+  gap: calc(20 * var(--u));
+}
+
+.glassCard {
+  border-radius: calc(16 * var(--u));
+  padding: calc(24 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(12 * var(--u));
+}
+
+.iconGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(132 * var(--u)), 1fr));
+  gap: calc(12 * var(--u));
+}
+
+.iconItem {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  padding: calc(12 * var(--u));
+  border-radius: calc(10 * var(--u));
+  border: 1px solid var(--line-2);
+  background: var(--bg-2);
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  color: var(--ink-2);
+}
+
+.markComparison {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(24 * var(--u));
+  padding: calc(24 * var(--u));
+  border-radius: calc(16 * var(--u));
+  background: var(--slate);
+  border: 1px solid var(--line);
+}
+
+.refImage {
+  width: calc(72 * var(--u));
+  height: calc(72 * var(--u));
+  border-radius: calc(12 * var(--u));
+  object-fit: cover;
+}
+
+.typeHeadline {
+  font-size: calc(52 * var(--u));
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.tabularTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--mono);
+  font-size: calc(13 * var(--u));
+  font-variant-numeric: tabular-nums;
+}
+
+.tabularTable th,
+.tabularTable td {
+  text-align: left;
+  padding: calc(10 * var(--u)) calc(12 * var(--u));
+  border-bottom: 1px solid var(--line-2);
+}
+
+.tabularTable th {
+  color: var(--ink-3);
+  font-weight: 400;
+}

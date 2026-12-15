@@ -1,0 +1,20 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  font-size: calc(16 * var(--u));
+  font-weight: 500;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.arrow {
+  width: calc(16 * var(--u));
+  height: calc(16 * var(--u));
+  flex-shrink: 0;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.link:hover .arrow {
+  transform: translateX(calc(4 * var(--u)));
+}

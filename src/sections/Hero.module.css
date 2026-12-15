@@ -1,0 +1,180 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: calc(900 * var(--u));
+}
+
+.headline {
+  position: absolute;
+  left: calc(67 * var(--u));
+  top: calc(526 * var(--u));
+  font-weight: 300;
+  font-size: calc(74 * var(--u));
+  line-height: calc(68 * var(--u));
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.lineMask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: calc(6 * var(--u));
+}
+
+.lineInner {
+  display: block;
+}
+
+.subline {
+  position: absolute;
+  left: calc(67 * var(--u));
+  top: calc(684 * var(--u));
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  font-size: calc(20 * var(--u));
+  color: var(--ink-2);
+  letter-spacing: -0.005em;
+}
+
+.mintDot {
+  width: calc(7 * var(--u));
+  height: calc(7 * var(--u));
+  border-radius: 999px;
+  background: var(--mint);
+  box-shadow: 0 0 calc(8 * var(--u)) var(--mint);
+  flex-shrink: 0;
+}
+
+.buttons {
+  position: absolute;
+  left: calc(67 * var(--u));
+  top: calc(742 * var(--u));
+  display: flex;
+  align-items: center;
+  gap: calc(11 * var(--u));
+}
+
+.proofLine {
+  position: absolute;
+  left: calc(67 * var(--u));
+  top: calc(820 * var(--u));
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  color: var(--ink-3);
+  letter-spacing: 0.04em;
+  white-space: pre;
+}
+
+.scrollCard {
+  position: absolute;
+  left: calc(1202 * var(--u));
+  top: calc(703 * var(--u));
+  width: calc(193 * var(--u));
+  height: calc(152 * var(--u));
+  border-radius: calc(12 * var(--u));
+  padding: calc(16 * var(--u)) calc(17 * var(--u));
+  background: linear-gradient(160deg, rgba(238, 110, 87, 0.82), rgba(224, 95, 79, 0.7));
+  border: 1px solid rgba(254, 205, 165, 0.35);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  color: #1a0f0d;
+  font-size: calc(27 * var(--u));
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  transition:
+    transform 0.35s var(--ease-out),
+    background 0.35s var(--ease-out),
+    box-shadow 0.35s var(--ease-out);
+}
+
+.scrollCard:hover {
+  transform: translateY(calc(-4 * var(--u)));
+  background: linear-gradient(160deg, rgba(246, 174, 142, 0.9), rgba(238, 110, 87, 0.82));
+  box-shadow: 0 calc(16 * var(--u)) calc(40 * var(--u)) rgba(238, 110, 87, 0.32);
+}
+
+.scrollArrow {
+  align-self: flex-end;
+  width: calc(22 * var(--u));
+  height: calc(22 * var(--u));
+  animation: scrollBob 2.2s var(--ease-in-out) infinite;
+}
+
+@keyframes scrollBob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(calc(5 * var(--u)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrollArrow {
+    animation: none;
+  }
+}
+
+@media (max-width: 820px) {
+  .hero {
+    min-height: 100svh;
+    height: auto;
+  }
+  .headline {
+    left: 20px;
+    top: auto;
+    bottom: 262px;
+    font-size: 46px;
+    line-height: 44px;
+  }
+  .subline {
+    left: 20px;
+    top: auto;
+    bottom: 224px;
+    font-size: 16px;
+    gap: 8px;
+  }
+  .mintDot {
+    width: 7px;
+    height: 7px;
+  }
+  .buttons {
+    left: 20px;
+    right: 20px;
+    top: auto;
+    bottom: 152px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .buttons > * {
+    height: 46px;
+    font-size: 15px;
+    padding: 0 16px;
+    border-radius: 10px;
+  }
+  .proofLine {
+    display: none;
+  }
+  .scrollCard {
+    left: auto;
+    right: 20px;
+    top: auto;
+    bottom: 28px;
+    width: 150px;
+    height: 92px;
+    font-size: 18px;
+    padding: 12px 14px;
+    border-radius: 10px;
+  }
+  .scrollArrow {
+    width: 18px;
+    height: 18px;
+  }
+}

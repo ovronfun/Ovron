@@ -1,0 +1,15 @@
+.box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
+.svg {
+  width: calc(22 * var(--u));
+  height: calc(22 * var(--u));
+  display: block;
+}

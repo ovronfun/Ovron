@@ -1,0 +1,241 @@
+.end {
+  min-height: 100vh;
+  padding: calc(230 * var(--u)) calc(64 * var(--u)) calc(36 * var(--u));
+  display: flex;
+  flex-direction: column;
+}
+
+.ctaWrap {
+  max-width: calc(880 * var(--u));
+  width: 100%;
+  margin: 0 auto;
+}
+
+.ctaPanel {
+  position: relative;
+  padding: calc(56 * var(--u)) calc(60 * var(--u)) calc(50 * var(--u));
+  border-radius: calc(18 * var(--u));
+  background: linear-gradient(180deg, rgba(238, 110, 87, 0.16), rgba(39, 46, 59, 0.4));
+  text-align: center;
+  overflow: hidden;
+}
+
+.ctaTopHighlight {
+  position: absolute;
+  top: 0;
+  left: 15%;
+  right: 15%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(254, 205, 165, 0.8), transparent);
+  pointer-events: none;
+}
+
+.ctaHeadline {
+  margin-top: calc(22 * var(--u));
+  font-weight: 300;
+  font-size: calc(72 * var(--u));
+  letter-spacing: -0.032em;
+  line-height: 1.02;
+  color: var(--ink);
+}
+
+.ctaLede {
+  max-width: calc(520 * var(--u));
+  margin: calc(20 * var(--u)) auto 0;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  margin-top: calc(32 * var(--u));
+}
+
+.ctaNote {
+  margin-top: calc(22 * var(--u));
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+  white-space: pre-wrap;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: calc(150 * var(--u));
+}
+
+.linkGrid {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(4, 1fr);
+  gap: calc(40 * var(--u));
+  padding-bottom: calc(40 * var(--u));
+  border-bottom: 1px solid var(--line);
+}
+
+.brandCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.brandRow {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+}
+
+.brandWordmark {
+  font-family: var(--sans);
+  font-size: calc(21 * var(--u));
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.brandCopy {
+  font-size: calc(15 * var(--u));
+  line-height: 1.5;
+  color: var(--ink-3);
+  max-width: calc(280 * var(--u));
+  margin-top: calc(16 * var(--u));
+}
+
+.liveChip {
+  margin-top: calc(22 * var(--u));
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(8 * var(--u)) calc(20 * var(--u));
+  margin-top: calc(18 * var(--u));
+}
+
+.xLink {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--u));
+  font-size: calc(14 * var(--u));
+  color: var(--ink-2);
+  transition: color 0.2s var(--ease-out);
+}
+
+.xLink:hover {
+  color: var(--ink);
+}
+
+.xLink svg {
+  width: calc(16 * var(--u));
+  height: calc(16 * var(--u));
+}
+
+.colHeading {
+  font-family: var(--mono);
+  font-size: calc(11 * var(--u));
+  letter-spacing: 0.1em;
+  color: var(--ink-3);
+  margin-bottom: calc(16 * var(--u));
+}
+
+.colList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: calc(11 * var(--u));
+}
+
+.colLink {
+  font-size: calc(15 * var(--u));
+  color: var(--ink-2);
+  text-align: left;
+  transition: color 0.2s var(--ease-out);
+}
+
+.colLink:hover {
+  color: var(--ink);
+}
+
+.legalBar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: calc(16 * var(--u));
+  padding-top: calc(22 * var(--u));
+  font-size: calc(13 * var(--u));
+  color: var(--ink-3);
+}
+
+.legalLinks {
+  display: flex;
+  align-items: center;
+  gap: calc(24 * var(--u));
+}
+
+.legalLink {
+  color: var(--ink-3);
+  transition: color 0.2s var(--ease-out);
+}
+
+.legalLink:hover {
+  color: var(--ink);
+}
+
+.giantWordmark {
+  margin-top: calc(26 * var(--u));
+  font-weight: 300;
+  font-size: calc(236 * var(--u));
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(254, 205, 165, 0.24), rgba(238, 110, 87, 0) 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (max-width: 820px) {
+  .end {
+    padding: 150px 16px 26px;
+  }
+  .ctaPanel {
+    padding: 40px 22px 34px;
+    border-radius: 14px;
+  }
+  .ctaHeadline {
+    font-size: 42px;
+  }
+  .ctaButtons {
+    flex-wrap: wrap;
+  }
+  .footer {
+    padding-top: 90px;
+  }
+  .linkGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+  }
+  .brandCol {
+    grid-column: 1 / -1;
+  }
+  .colLink {
+    font-size: 14.5px;
+  }
+  .legalBar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 12px;
+  }
+  .legalLinks {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .giantWordmark {
+    font-size: 76px;
+    margin-top: 22px;
+  }
+}

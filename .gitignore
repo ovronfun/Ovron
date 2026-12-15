@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+coverage
+promo-video/out
+promo-video/node_modules
+*.log
+.DS_Store
+promo-video/.git.bak

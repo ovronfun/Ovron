@@ -1,0 +1,65 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  height: calc(24 * var(--u));
+  padding: 0 calc(9 * var(--u));
+  border-radius: calc(6 * var(--u));
+  font-family: var(--mono);
+  font-size: calc(11 * var(--u));
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: var(--ink-2);
+  background: rgba(246, 174, 142, 0.08);
+  border: 1px solid rgba(246, 174, 142, 0.14);
+  white-space: nowrap;
+}
+
+.up {
+  color: var(--mint);
+  background: rgba(206, 224, 186, 0.1);
+  border-color: rgba(206, 224, 186, 0.2);
+}
+
+.down {
+  color: #ff8a7a;
+  background: rgba(244, 40, 38, 0.1);
+  border-color: rgba(244, 40, 38, 0.22);
+}
+
+.live {
+  color: var(--mint);
+  background: rgba(206, 224, 186, 0.1);
+  border-color: rgba(206, 224, 186, 0.2);
+}
+
+.warn {
+  color: var(--cream);
+  background: rgba(254, 205, 165, 0.1);
+  border-color: rgba(254, 205, 165, 0.2);
+}
+
+.liveDot {
+  width: calc(6 * var(--u));
+  height: calc(6 * var(--u));
+  border-radius: 999px;
+  background: var(--mint);
+  box-shadow: 0 0 calc(8 * var(--u)) var(--mint);
+  animation: livePulse 2s var(--ease-in-out) infinite;
+}
+
+@keyframes livePulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liveDot {
+    animation: none;
+  }
+}

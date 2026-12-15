@@ -1,0 +1,17 @@
+.glass {
+  background: var(--glass);
+  border: 1px solid rgba(255, 200, 180, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 238, 0.08),
+    0 calc(24 * var(--u)) calc(60 * var(--u)) rgba(5, 5, 10, 0.45);
+  -webkit-backdrop-filter: blur(22px) saturate(1.3);
+  backdrop-filter: blur(22px) saturate(1.3);
+}
+
+.interactive {
+  transition: background var(--dur-base) var(--ease-out);
+}
+
+.interactive:hover {
+  background: var(--glass-hi);
+}

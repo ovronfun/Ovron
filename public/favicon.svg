@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <clipPath id="ovron-fav-left">
+      <rect x="0" y="0" width="50" height="100" />
+    </clipPath>
+    <clipPath id="ovron-fav-upper-left">
+      <rect x="0" y="0" width="50" height="50" />
+    </clipPath>
+    <clipPath id="ovron-fav-right">
+      <rect x="50" y="0" width="50" height="100" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ovron-fav-left)">
+    <path
+      fill="#ee6e57"
+      fill-rule="evenodd"
+      d="M50 4 L66.8 33.6 L95 50 L66.8 66.4 L50 96 L33.2 66.4 L5 50 L33.2 33.6 Z M50 28 Q51.5 48.5 72 50 Q51.5 51.5 50 72 Q48.5 51.5 28 50 Q48.5 48.5 50 28 Z"
+    />
+  </g>
+  <g clip-path="url(#ovron-fav-upper-left)">
+    <path
+      fill="#e05f4f"
+      fill-rule="evenodd"
+      d="M50 4 L66.8 33.6 L95 50 L66.8 66.4 L50 96 L33.2 66.4 L5 50 L33.2 33.6 Z M50 28 Q51.5 48.5 72 50 Q51.5 51.5 50 72 Q48.5 51.5 28 50 Q48.5 48.5 50 28 Z"
+    />
+  </g>
+  <g clip-path="url(#ovron-fav-right)">
+    <path
+      fill="#f6ae8e"
+      fill-rule="evenodd"
+      d="M50 4 L66.8 33.6 L95 50 L66.8 66.4 L50 96 L33.2 66.4 L5 50 L33.2 33.6 Z M50 28 Q51.5 48.5 72 50 Q51.5 51.5 50 72 Q48.5 51.5 28 50 Q48.5 48.5 50 28 Z"
+    />
+  </g>
+  <circle cx="77" cy="22.5" r="5.8" fill="#cee0ba" />
+</svg>

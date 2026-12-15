@@ -1,0 +1,33 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--u));
+  height: calc(30 * var(--u));
+  padding: 0 calc(10 * var(--u));
+  border-radius: calc(8 * var(--u));
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  color: var(--ink-2);
+  background: rgba(246, 174, 142, 0.08);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.copyButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(20 * var(--u));
+  height: calc(20 * var(--u));
+  color: var(--ink-3);
+  border-radius: calc(4 * var(--u));
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.copyButton:hover {
+  color: var(--ink);
+}
+
+.copied {
+  color: var(--mint);
+}

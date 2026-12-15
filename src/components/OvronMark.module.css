@@ -1,0 +1,64 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+}
+
+.svg {
+  display: block;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.glow {
+  filter: drop-shadow(0 0 calc(14 * var(--u)) rgba(238, 110, 87, 0.45));
+}
+
+.leftHalf,
+.rightHalf {
+  transition: transform 0.35s var(--ease-out);
+}
+
+.animated:hover .leftHalf {
+  transform: translateX(-1.5px);
+}
+
+.animated:hover .rightHalf {
+  transform: translateX(1.5px);
+}
+
+.dot {
+  transform-origin: 77px 22.5px;
+}
+
+.animated .dot {
+  animation: dotPulse 2.4s var(--ease-in-out) infinite;
+}
+
+.wordmark {
+  font-family: var(--sans);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1;
+}
+
+@keyframes dotPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated .dot {
+    animation: none;
+  }
+  .leftHalf,
+  .rightHalf {
+    transition: none;
+  }
+}
