@@ -26,14 +26,50 @@
     />
     <meta name="twitter:image" content="/brand/ovron-coin.png" />
 
-    <link rel="canonical" href="https://ovron.app/" />
-    <meta property="og:url" content="https://ovron.app/" />
+    <link rel="canonical" href="https://ovron.fun/" />
+    <meta property="og:url" content="https://ovron.fun/" />
     <meta property="og:site_name" content="Ovron" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/brand/ovron-coin.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Ovron",
+        "url": "https://ovron.fun/",
+        "logo": "https://ovron.fun/brand/ovron-mark.png",
+        "sameAs": ["https://x.com/Ovron_fun", "https://github.com/ovronfun/Ovron"]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Ovron",
+        "url": "https://ovron.fun/",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Any (web browser)",
+        "description": "Ovron scans Ethereum, EVM L2, Solana and Cosmos Hub addresses for exposed public keys, generates an ML-DSA-65 post-quantum key in your browser, and anchors a commitment on mainnet.",
+        "sameAs": ["https://x.com/Ovron_fun", "https://github.com/ovronfun/Ovron"]
+      }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main style="font-family:system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;color:#eee;background:#0b0c12">
+        <h1>Ovron: Post-Quantum Authority Layer</h1>
+        <p>Ovron scans wallets and smart contracts on Ethereum, Base, Arbitrum, OP Mainnet, Solana and Cosmos Hub for exposed ECDSA/Ed25519 public keys, generates a NIST FIPS 204 ML-DSA-65 key locally in your browser, and anchors a commitment linking your address to that key on mainnet. There is no backend or account, and scanning never moves funds.</p>
+        <ul>
+          <li><a href="/app/scan">Scanner</a></li>
+          <li><a href="/privacy">Privacy</a>, <a href="/terms">Terms</a>, <a href="/disclosures">Disclosures</a></li>
+          <li><a href="https://github.com/ovronfun/Ovron">Source on GitHub</a></li>
+          <li><a href="https://x.com/Ovron_fun">@Ovron_fun on X</a></li>
+        </ul>
+        <p>Enable JavaScript to use the app.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
