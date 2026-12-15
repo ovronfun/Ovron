@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 're
 import { createPortal } from 'react-dom'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Button, getButtonClassName } from '../components/Button'
+import { ContractAddress } from '../components/ContractAddress'
 import { Glass } from '../components/Glass'
 import { Icon, type IconName } from '../components/Icon'
 import { OvronMark } from '../components/OvronMark'
@@ -298,19 +299,22 @@ export function Nav() {
       data-in="nav"
       className={[styles.nav, navScrolled ? styles.scrolled : ''].filter(Boolean).join(' ')}
     >
-      <a
-        href="#top"
-        className={styles.brandLink}
-        onClick={(event) => {
-          if (location.pathname === '/') {
-            event.preventDefault()
-            window.scrollTo({ top: 0, behavior: 'smooth' })
-          }
-        }}
-      >
-        <OvronMark size={34} glow animated />
-        <span className={styles.wordmark}>Ovron</span>
-      </a>
+      <div className={styles.brandGroup}>
+        <a
+          href="#top"
+          className={styles.brandLink}
+          onClick={(event) => {
+            if (location.pathname === '/') {
+              event.preventDefault()
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }
+          }}
+        >
+          <OvronMark size={34} glow animated />
+          <span className={styles.wordmark}>Ovron</span>
+        </a>
+        <ContractAddress className={styles.caPill} />
+      </div>
 
       <nav className={styles.centerMenu} aria-label="Primary">
         {DROPDOWN_ORDER.map((id) => {

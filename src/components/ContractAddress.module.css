@@ -1,0 +1,41 @@
+.ca {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(6 * var(--u));
+  padding: calc(5 * var(--u)) calc(6 * var(--u)) calc(5 * var(--u)) calc(10 * var(--u));
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: calc(12 * var(--u));
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.label {
+  color: var(--ink-3);
+}
+
+.value {
+  color: var(--ink);
+}
+
+.copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(22 * var(--u));
+  height: calc(22 * var(--u));
+  border-radius: 999px;
+  color: var(--ink-3);
+  transition: color 0.2s var(--ease-out);
+}
+
+.copy:hover,
+.copied {
+  color: var(--ink);
+}
+
+.copy svg {
+  width: calc(14 * var(--u));
+  height: calc(14 * var(--u));
+}

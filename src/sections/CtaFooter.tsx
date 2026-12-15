@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Button, getButtonClassName } from '../components/Button'
 import { Chip } from '../components/Chip'
+import { ContractAddress } from '../components/ContractAddress'
 import { Glass } from '../components/Glass'
 import { Lede } from '../components/Lede'
 import { OvronMark } from '../components/OvronMark'
@@ -61,6 +62,7 @@ export function CtaFooter() {
             <Chip variant="live" className={styles.liveChip}>
               Mainnet ready
             </Chip>
+            <ContractAddress full className={styles.caFooter} />
             <div className={styles.socials}>
               <a
                 className={styles.xLink}
